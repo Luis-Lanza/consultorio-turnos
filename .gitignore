@@ -1,0 +1,16 @@
+node_modules/
+dist/
+backend/build/
+data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.tsbuildinfo

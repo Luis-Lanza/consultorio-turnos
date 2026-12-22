@@ -1,0 +1,12 @@
+{
+  "name": "consultorio-escpos-emulator",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local ESC/POS development emulator; not a production print service",
+  "scripts": {
+    "start": "escpos-emulator"
+  },
+  "dependencies": {
+    "escpos-emulator": "0.3.0"
+  }
+}

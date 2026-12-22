@@ -1,0 +1,41 @@
+{
+  "title": "Consultorio · Recepción y turnos",
+  "brief": "Cinco direcciones visuales para un consultorio de un médico. Paciente: CONSULTA NUEVA o CONTROL sin datos personales. Cola única por llegada, número desde 001 cada día, gestión de ausentes y finalización, TV e historial por fechas. Total de consultas solo finalizadas. Impresión ESC/POS prevista con emulador; estos mockups no imprimen. Cada dirección incluye cuatro vistas navegables con datos ficticios.",
+  "artboards": [
+    {
+      "file": "01-calm.html",
+      "title": "Calma clínica",
+      "tradeoff": "Interfaz luminosa y familiar; prioriza claridad sobre densidad.",
+      "width": 1440,
+      "height": 1100
+    },
+    {
+      "file": "02-command.html",
+      "title": "Centro de atención",
+      "tradeoff": "Panel compacto con navegación lateral; más información para el personal.",
+      "width": 1440,
+      "height": 1100
+    },
+    {
+      "file": "03-human.html",
+      "title": "Cercanía",
+      "tradeoff": "Tipografía amplia y tonos cálidos; ocupa más espacio para facilitar la lectura.",
+      "width": 1440,
+      "height": 1100
+    },
+    {
+      "file": "04-shadcn-consultorio.html",
+      "title": "shadcn · Consultorio",
+      "tradeoff": "Panel claro inspirado en shadcn: cuatro vistas y acciones en memoria para cola, ausentes al final con igual número, falla y reimpresión simuladas, cierre Sin atender y reinicio diario en 001. Acceso de cuenta única y copia diaria explícitamente simulados, sin seguridad ni respaldo real. Reporte por rango estático identificado; animaciones breves con movimiento reducido. Más controles de demostración, no aplicación de producción ni componentes React reales.",
+      "width": 1440,
+      "height": 1100
+    },
+    {
+      "file": "05-pastel-consultorio.html",
+      "title": "Un momento · Pastel",
+      "tradeoff": "Identidad editorial cálida: bienvenida asimétrica en menta y lavanda, mesa de atención con foco durazno, sala de espera monumental e historial tipo archivo. Controles inspirados en shadcn, sin React; acceso separado y gestión en diálogo reducen ruido. Flujos en memoria y reporte histórico estático, no seguridad, impresión ni respaldo reales. Mayor aire visual a cambio de menor densidad.",
+      "width": 1440,
+      "height": 1100
+    }
+  ]
+}

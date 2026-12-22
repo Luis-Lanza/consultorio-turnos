@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "comments": [
+    {
+      "id": "03ttjo6x",
+      "file": "05-pastel-consultorio.html",
+      "selector": "#recent",
+      "excerpt": "Llamados anteriores: 020 · 019 · 018",
+      "comment": "esta parte se ve muy SOSA",
+      "createdAt": "2026-10-31T02:38:13.913Z",
+      "status": "resolved",
+      "sentAt": "2026-10-31T02:38:14.047Z",
+      "resolvedAt": "2026-10-31T02:38:38.861Z"
+    },
+    {
+      "id": "1lp4xlqi",
+      "file": "05-pastel-consultorio.html",
+      "selector": "#reports > details",
+      "excerpt": "Cierres de esta sesión de demostración No modifican el reporte estático. Sin atender no suma consultas ni pasa al siguiente día. Sin cierres en esta sesión.",
+      "comment": "esto de aqui me refiero",
+      "createdAt": "2026-10-31T03:01:47.654Z",
+      "status": "resolved",
+      "sentAt": "2026-10-31T03:01:47.877Z",
+      "resolvedAt": "2026-10-31T03:27:01.169Z",
+      "screenshot": ".screenshots/1lp4xlqi.jpg"
+    },
+    {
+      "id": "dmysaji7",
+      "file": "05-pastel-consultorio.html",
+      "selector": "#patient > div > div:nth-of-type(2)",
+      "excerpt": "CONSULTA NUEVA Es mi primera visita al consultorio ↗ CONTROL Vengo a continuar mi atención ↗",
+      "comment": "esta seccion no esta centrada! es a proposito?",
+      "createdAt": "2026-10-31T03:30:56.739Z",
+      "status": "resolved",
+      "sentAt": "2026-10-31T03:30:56.902Z",
+      "resolvedAt": "2026-10-31T03:31:50.682Z",
+      "screenshot": ".screenshots/dmysaji7.png"
+    }
+  ]
+}
